@@ -1,7 +1,10 @@
 Welcome to the CSCD349 wiki!
--Scanner (x)
--Rename methods and variables
--Factories
--Attack interface
--Flyweight
--
+1. Scanner (x)
+2. Rename methods and variables/ coding standards
+3. Factories/collapse
+4. Attack interface
+5. Flyweight
+6. Singleton
+7. Remove dead code
+8. Change visibility
+9. Extract methods
