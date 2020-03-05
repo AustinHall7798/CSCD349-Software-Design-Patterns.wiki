@@ -5,6 +5,6 @@ Welcome to the CSCD349 wiki!
 4. Attack interface
 5. Flyweight
 6. Singleton
-7. Remove dead code
+7. Remove dead code (x)
 8. Change visibility
 9. Extract methods
