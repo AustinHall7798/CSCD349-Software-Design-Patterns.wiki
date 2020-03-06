@@ -6,5 +6,5 @@ Welcome to the CSCD349 wiki!
 5. Flyweight
 6. Singleton
 7. Remove dead code (x)
-8. Change visibility
+8. Change visibility (pending x)
 9. Extract methods
