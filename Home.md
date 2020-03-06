@@ -5,6 +5,6 @@ Welcome to the CSCD349 wiki!
 4. Attack interface (x)
 5. Flyweight
 6. Singleton
-7. Remove dead code (x)
+7. Remove dead code, compareTo and theHero in Dungeon class (x)
 8. Change visibility (pending x)
 9. Extract methods
