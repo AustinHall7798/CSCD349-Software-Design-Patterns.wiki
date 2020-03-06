@@ -2,7 +2,7 @@ Welcome to the CSCD349 wiki!
 1. Scanner (x)
 2. Rename methods and variables/ coding standards (pending x)
 3. Factories/collapse (x)
-4. Attack interface
+4. Attack interface (x)
 5. Flyweight
 6. Singleton
 7. Remove dead code (x)
